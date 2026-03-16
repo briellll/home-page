@@ -2,6 +2,10 @@
 
 Landing page responsiva com suporte a tema claro/escuro e menu mobile.
 
+<img width="1882" height="870" alt="{BCBB8780-8F41-4069-8E74-BB1985BD3705}" src="https://github.com/user-attachments/assets/4a836feb-ae2c-4e7c-a15e-4a274254f66a" />
+
+<img width="1863" height="841" alt="{19EB85D7-E677-4CA9-8E3F-83B28C622B7B}" src="https://github.com/user-attachments/assets/394d0a4d-2ffa-4ee7-85a0-370116d9b467" />
+
 ---
 
 ## Estrutura do projeto
